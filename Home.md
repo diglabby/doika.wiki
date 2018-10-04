@@ -11,7 +11,7 @@ Doika - модуль, які дапамагае прымайць ахвярав�
 ## Як пачаць распрацоўку?
 1. Праглядзець https://realtimeboard.com/app/board/o9J_k0X88dM=/. Асноуныя районы: "Архiтэктура файлау i базы iтэрацыi 1.2"(https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346027045333), "Блок-схемы" (https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346144718504), "Спiсак класау"(https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346135802429).
 2. Раздзел Вiкi на github проекта https://github.com/diglabby/doika/wiki/ Асаблiва разделы "Для распрацоушчыкау".
-3. Запытаць у slack бугучых кодзерау праекту: @fr0zen, @tyuba4, @Сёмка, @SvetaN (запрашенне да чатау магчыма атрымаць у rizoma).
+3. Запытаць у slack бягучых кодзерау праекту: @fr0zen, @tyuba4, @Сёмка, @SvetaN (запрашенне да чатау магчыма атрымаць у rizoma).
 
 
 
