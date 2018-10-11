@@ -16,7 +16,7 @@ Doika - модуль, які дапамагае прымайць ахвярав�
 - "Блок-схемы" [спасылка](https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346144718504)
 - "Спiсак класау"[спасылка](https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346135802429)
 - Вiкi https://github.com/diglabby/doika/wiki/ "Для распрацоўшчыкау".
-Пры з'яўленні пытанняў і цяжкасцей запытаць у Slack бягучых удзельникаў каманды: @fr0zen, @tyuba4, @Сёмка, @SvetaN (інвайт у канал Slack магчыма атрымаць звярнущшыся да нас праз [форму](https://docs.google.com/forms/d/e/1FAIpQLSf3q7HMtfJly4wCrRyIlHDdAzFExSjw2vqbA62XFJHofjMqjg/viewform)).
+- Пры з'яўленні пытанняў і цяжкасцей запытаць у Slack бягучых удзельникаў каманды: @fr0zen, @tyuba4, @Сёмка, @SvetaN (інвайт у канал Slack магчыма атрымаць звярнущшыся да нас праз [форму](https://docs.google.com/forms/d/e/1FAIpQLSf3q7HMtfJly4wCrRyIlHDdAzFExSjw2vqbA62XFJHofjMqjg/viewform)).
 
 
 
