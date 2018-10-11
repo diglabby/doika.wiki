@@ -10,7 +10,7 @@ Doika - модуль, які дапамагае прымайць ахвярав�
 
 ## Як пачаць распрацоўку?
 1. Праглядзець статус і роадмэп распрацоукi праекта на старонцы [milestones](https://github.com/diglabby/doika/milestones?direction=asc&sort=due_date&state=open)
-2. Як разгарнуць лакальны асяродак для распрацоўкі [інструкцыя] ().
+2. Як разгарнуць лакальны асяродак для распрацоўкі [інструкцыя] (TODO).
 3. Праглядзець [дакументацыю](https://realtimeboard.com/app/board/o9J_k0X88dM=/). 
 - [Архiтэктура файлаў i базы](https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346027045333)
 - [Блок-схемы](https://realtimeboard.com/app/board/o9J_k0X88dM=/?moveToWidget=3074457346144718504)
