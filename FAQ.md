@@ -25,5 +25,5 @@ Doika дае магчымасць збіраць грошы не на канкр
 Калі ласка, будзе ўважлівы. Зварот грашовых сум, калі вы здзейсніце ахвяраванне, не ажыццяўляецца.
 
 ## Карысныя спасылкі
-* Тэхнічныя аспекты станоўкі https://it.falanster.by/blog/2018/04/23/donate-module-benefits-for-ngos/
-* https://it.falanster.by/blog/2018/08/31/donate-module-benefits-for-ngos-2/
+* Тэхнічныя [аспекты](https://it.falanster.by/blog/2018/04/23/donate-module-benefits-for-ngos/)
+* Юрыдычныя [пытанні](https://it.falanster.by/blog/2018/08/31/donate-module-benefits-for-ngos-2/)
