@@ -13,7 +13,7 @@ Doika - модуль, які дапамагае прымаць ахвярава�
 * [NPM](https://nodejs.org/en/download/)
 
 * [Кодынг-стандарт](https://github.com/diglabby/doika/wiki/Кодынг-стандарт) 
-* [Прыклад афармлення бага](https://github.com/diglabby/doika/wiki/_new)
+* [Прыклад афармлення бага](https://github.com/diglabby/doika/wiki/Прыклад-афармлення-бага)
 * Увага! Робім усё пул рэквэсты ў галіну dev
 
 ## Што трэба каб паставіць модуль?
