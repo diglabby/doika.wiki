@@ -4,14 +4,6 @@ Doika - модуль, які дапамагае прымаць ахвярава�
 
 для чаго патрэбны ключавыя файлы (канфіг файл, файл інсталятар, дзе ляжыць фронт, дзе бэк, якія заўвагі па шляхах
 
-## Патрабаванні да распрацоўкі
-Для распрацоўшчыкаў:
-* Web-server: [Apache](https://httpd.apache.org/download.cgi)
-* DB: MySQL, PostgreSQL, SQLite, MSSQL Server [Поўны спіс](https://laravel.com/docs/5.7/database)
-* PHP >= 7.1.3 [PHP Extensions](https://github.com/diglabby/doika/blob/master/composer.json#L8-L9)
-* [Composer](https://getcomposer.org/download/)
-* [NPM](https://nodejs.org/en/download/)
-
 * [Кодынг-стандарт](https://github.com/diglabby/doika/wiki/Кодынг-стандарт) 
 * [Прыклад афармлення бага](https://github.com/diglabby/doika/wiki/Прыклад-афармлення-бага)
 * Увага! Робім усё пул рэквэсты ў галіну dev
