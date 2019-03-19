@@ -14,5 +14,4 @@
 3. Тут таксама можа быць трохі цікавостак zuravina: soonreal Смалянка Юрыдычны статус арганізацыі - з… (інвайт на дошку https://trello.com/invite/b/pF1YpJKq/78590c8218435e5b5940c58bbcc92c23/digital-lab-blog)
 
 
-Актуальная спасылка для уваходу на модуль
-https://github.com/diglabby/doika_1.2/wiki/%D0%90%D0%BB%D0%B3%D0%B0%D1%80%D1%8B%D1%82%D0%BC-%D1%83%D0%B2%D0%B0%D1%85%D0%BE%D0%B4%D0%B0-%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%BD%D0%BA%D1%83-%D0%B0%D0%B4%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D1%80%D1%8B%D1%80%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F
+Актуальная [спасылка для уваходу на модуль](https://github.com/diglabby/doika/wiki/%5B%D0%90%D1%80%D0%B3%D0%B0%D0%BD%D1%96%D0%B7%D0%B0%D1%86%D1%8B%D1%8F%D0%BC%5D-Doika:-%D1%83%D0%B2%D0%B0%D1%85%D0%BE%D0%B4-%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%BD%D0%BA%D1%83-%D0%B0%D0%B4%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F)
