@@ -28,7 +28,7 @@ Doika - модуль, які дапамагае прымаць ахвярава�
 ![](https://trello-attachments.s3.amazonaws.com/5afee29cdc7e2f274f42491b/5bb66bb619b45a5e5bf3f89a/1667f21546988191810730b1579c02cb/doika_end_gif.gif)
 
 ## Засталіся пытанні?
-Заходзьце на старонку з найбольш частымі пытаннямі па праэкту Doika [FAQ](diglabby/doika/wiki/FAQ)
+Заходзьце на старонку з найбольш частымі пытаннямі па праэкту Doika [FAQ](https://github.com/diglabby/doika/wiki/FAQ)
 
 
 
