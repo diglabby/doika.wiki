@@ -24,6 +24,8 @@
     - [Праца з issues са спасылкай на РТБ (макеты, вертска, прататыпы)](Праца-з-issues-са-спасылкай-на-РТБ-(макеты,-вертска,-прататыпы))
     - [Версіянаванне](Версіянаванне)
     - [Разгортванне на тэставы сэрвер. Devops'ам](https://github.com/diglabby/doika/wiki/Разгортванне-на-тэставы-сэрвер.-Devops'ам)
+    - [Як ставіць віджэт (кліентскую частку) Doika](https://github.com/diglabby/doika/wiki/%D0%AF%D0%BA-%D1%81%D1%82%D0%B0%D0%B2%D1%96%D1%86%D1%8C-%D0%B2%D1%96%D0%B4%D0%B6%D1%8D%D1%82-(%D0%BA%D0%BB%D1%96%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D1%83%D1%8E-%D1%87%D0%B0%D1%81%D1%82%D0%BA%D1%83)-Doika)
+
 
 ## Як працуе Doika
 ![image](https://trello-attachments.s3.amazonaws.com/5afee29cdc7e2f274f42491b/5bb66bb619b45a5e5bf3f89a/1667f21546988191810730b1579c02cb/doika_end_gif.gif)
