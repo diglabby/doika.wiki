@@ -7,7 +7,7 @@ Vue learning materials
 
 Абодвы даволі кароткія. Калі ёсць жаданне болей глыбока вывучыць Vue, то можна прайсці бясплатны [Learn Vue 2: Step By Step](https://laracasts.com/series/learn-vue-2-step-by-step), дзе ўжо 8 гадзін матэрыялу.
 
-Тым, хто хоча разабрацца як Vue праце ў пары з Laravel падыйдзе курс [Laravel, Vue and SPAs](https://laracasts.com/series/laravel-vue-and-spas).
+Тым, хто хоча разабрацца як Vue праце ў пары з Laravel падыйдзе курс [Laravel, Vue and SPAs](https://laracasts.com/series/laravel-vue-and-spas) (патрабуе мінімальных ведаў PHP і Laravel).
 
 ## Advanced Vue
 
