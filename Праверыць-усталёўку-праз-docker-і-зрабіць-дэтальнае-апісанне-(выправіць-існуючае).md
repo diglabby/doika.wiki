@@ -8,4 +8,4 @@
 Прыярытэт пад лінукс
 
 Спасылка на гайд (глядзець унізе):
-https://github.com/diglabby/doika/wiki/Усталёўка-для-Распрацоўшчыкаў
+https://github.com/diglabby/doika/wiki/Усталёўка-для-распрацоўшчыкаў
